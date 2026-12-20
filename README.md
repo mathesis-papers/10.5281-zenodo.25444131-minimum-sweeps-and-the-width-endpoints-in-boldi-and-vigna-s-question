@@ -5,13 +5,15 @@
 We answer Boldi and Vigna's open question on the width bounds for sweep dimension (arXiv:2610.41385v1, §6, p. 31, second bullet) by identifying the requirements that one sweep can meet with the chains in the product of a finite poset and a two-element chain. On at least two points, the lower bound holds with equality precisely for chains and antichains, and the upper bound precisely when two disjoint maximum antichains exist. The same description gives all minimum sweep systems and allows a different separation multiplicity at each point.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25444132](https://doi.org/10.5281/zenodo.25444132)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25444131](https://doi.org/10.5281/zenodo.25444131)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [boldi-vigna-general-sweep-endpoints](https://mathesis-omega-research.apps.chrono-ai.fun/papers/boldi-vigna-general-sweep-endpoints?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Minimum sweeps and the width endpoints in Boldi and Vigna's question. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/boldi-vigna-general-sweep-endpoints?version=1
+Haobo Ma, Wenlin Zhang (2026). Minimum sweeps and the width endpoints in Boldi and Vigna's question. Mathesis, version 1. https://doi.org/10.5281/zenodo.25444132
 
 ## Statement progress
 
