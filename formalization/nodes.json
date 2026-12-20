@@ -1,0 +1,238 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:boldi-vigna-general-sweep-endpoints:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c550bc5451de5ec39414ddaa28c77b6f656455f6",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c550bc5451de5ec39414ddaa28c77b6f656455f6/D5/S3/Combinatorics/SweepDimension/Endpoints.lean"
+      },
+      "lineage": "collected:boldi-vigna-general-sweep-endpoints:s1",
+      "macros": {
+        "\\sd": "\\operatorname{sweepdim}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "boldi-vigna-general-sweep-endpoints",
+      "scope": "in_scope",
+      "statement": "A set of requirements in $Q$ can be met by one order exactly when\nit is a chain. A family is a sweep system exactly when its orders\ncollectively meet all of $Q$. Consequently\n\\[\n                 \\sd(P)=w(Q)=\\theta(P).\n\\]\nAll minimum systems arise by partitioning $Q$ into $w(Q)$ chains\nand choosing for each chain any order meeting its requirements.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum sweeps and the width endpoints in Boldi and Vigna's question",
+      "toolchain": null,
+      "version": 1,
+      "work": "boldi-vigna-general-sweep-endpoints"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:boldi-vigna-general-sweep-endpoints:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c550bc5451de5ec39414ddaa28c77b6f656455f6",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c550bc5451de5ec39414ddaa28c77b6f656455f6/D5/S3/Combinatorics/SweepDimension/Endpoints.lean"
+      },
+      "lineage": "collected:boldi-vigna-general-sweep-endpoints:s2",
+      "macros": {
+        "\\sd": "\\operatorname{sweepdim}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "boldi-vigna-general-sweep-endpoints",
+      "scope": "in_scope",
+      "statement": "For $|P|\\ge2$, equality in $\\max(2,w(P))\\le\\sd(P)$ holds exactly for\nchains and antichains. Equality in $\\sd(P)\\le 2w(P)$ holds exactly\nwhen $P$ has two disjoint maximum antichains.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum sweeps and the width endpoints in Boldi and Vigna's question",
+      "toolchain": null,
+      "version": 1,
+      "work": "boldi-vigna-general-sweep-endpoints"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:boldi-vigna-general-sweep-endpoints:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c550bc5451de5ec39414ddaa28c77b6f656455f6",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c550bc5451de5ec39414ddaa28c77b6f656455f6/D5/S3/Combinatorics/SweepDimension/Endpoints.lean"
+      },
+      "lineage": "collected:boldi-vigna-general-sweep-endpoints:s3",
+      "macros": {
+        "\\sd": "\\operatorname{sweepdim}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "boldi-vigna-general-sweep-endpoints",
+      "scope": "in_scope",
+      "statement": "For integers $m_y\\ge0$, require at least $m_y$ sweeps separating $y$\nfrom each interval missing it. Counting repetitions, the minimum is\n\\[\n \\max\\Bigl\\{\\sum_{y\\in S}m_y:S\\subseteq P\n                       \\text{ has no three-element chain}\\Bigr\\}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum sweeps and the width endpoints in Boldi and Vigna's question",
+      "toolchain": null,
+      "version": 1,
+      "work": "boldi-vigna-general-sweep-endpoints"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:boldi-vigna-general-sweep-endpoints:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c550bc5451de5ec39414ddaa28c77b6f656455f6",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c550bc5451de5ec39414ddaa28c77b6f656455f6/D5/S3/Combinatorics/SweepDimension/Endpoints.lean"
+      },
+      "lineage": "collected:boldi-vigna-general-sweep-endpoints:s4",
+      "macros": {
+        "\\sd": "\\operatorname{sweepdim}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "boldi-vigna-general-sweep-endpoints",
+      "scope": "in_scope",
+      "statement": "In a forest ordered by ancestry, with ancestors smaller, let $L$\nbe the leaves and $M$ the maximal nonleaves. Then $\\sd(P)=|L|+|M|$.\nIn Figure~6 of \\cite[p.~21]{bv} the value is six.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum sweeps and the width endpoints in Boldi and Vigna's question",
+      "toolchain": null,
+      "version": 1,
+      "work": "boldi-vigna-general-sweep-endpoints"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:boldi-vigna-general-sweep-endpoints:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c550bc5451de5ec39414ddaa28c77b6f656455f6",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c550bc5451de5ec39414ddaa28c77b6f656455f6/D5/S3/Combinatorics/SweepDimension/Endpoints.lean"
+      },
+      "lineage": "collected:boldi-vigna-general-sweep-endpoints:s5",
+      "macros": {
+        "\\sd": "\\operatorname{sweepdim}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "boldi-vigna-general-sweep-endpoints",
+      "scope": "in_scope",
+      "statement": "For $P=\\prod_{i=1}^d\\{0,\\ldots,a_i\\}$ with integers $a_i\\ge0$, let\n$r=\\sum_i a_i$ and let $c_j$ count points of coordinate sum $j$.\nThen $\\sd(P)=c_{\\lfloor r/2\\rfloor}+c_{\\lfloor r/2\\rfloor+1}$.\nIn particular $\\sd(\\{0,1\\}^d)=\\binom{d+1}{\\lfloor(d+1)/2\\rfloor}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum sweeps and the width endpoints in Boldi and Vigna's question",
+      "toolchain": null,
+      "version": 1,
+      "work": "boldi-vigna-general-sweep-endpoints"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:boldi-vigna-general-sweep-endpoints:1:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c550bc5451de5ec39414ddaa28c77b6f656455f6",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c550bc5451de5ec39414ddaa28c77b6f656455f6/D5/S3/Combinatorics/SweepDimension/Endpoints.lean"
+      },
+      "lineage": "collected:boldi-vigna-general-sweep-endpoints:s6",
+      "macros": {
+        "\\sd": "\\operatorname{sweepdim}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "boldi-vigna-general-sweep-endpoints",
+      "scope": "in_scope",
+      "statement": "A lower set occurs exactly when for each maximal point $t$ the set\n$F_t=\\{x:\\phi(x)\\ge t\\}$ is nonempty and convex with $v(F_t)=t$.\nTwo systems of the same size on $P$ give the same family of regions\nin fixed coordinates exactly when relabelling the points by a\npermutation preserving convexity in both directions takes one\nordered system to the other.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum sweeps and the width endpoints in Boldi and Vigna's question",
+      "toolchain": null,
+      "version": 1,
+      "work": "boldi-vigna-general-sweep-endpoints"
+    }
+  ]
+}

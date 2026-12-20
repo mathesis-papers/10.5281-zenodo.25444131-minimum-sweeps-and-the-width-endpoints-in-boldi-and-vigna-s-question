@@ -1,0 +1,260 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Minimum sweeps and the width endpoints in Boldi and Vigna's question},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Sweep dimension of finite posets; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\sd}{\operatorname{sweepdim}}
+\title{Minimum sweeps and the width endpoints\\ in Boldi and Vigna's question}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Boldi and Vigna's open question on the width bounds for sweep
+dimension \cite[arXiv:2610.41385v1, \S6, p.~31, second bullet]{bv} by
+identifying the requirements that one sweep can meet with the chains in
+the product of a finite poset and a two-element chain.
+On at least two points, the lower bound holds with equality precisely
+for chains and antichains, and the upper bound precisely when two
+disjoint maximum antichains exist. The same description gives all
+minimum sweep systems and allows a different separation multiplicity
+at each point.
+\end{abstract}
+
+\section{What one sweep can do}
+
+Let $P$ be a finite poset of width $w(P)$, the largest size of an
+antichain. An interval is any order-convex subset $I$ of $P$, so
+$a,b\in I$ and $a\le x\le b$ imply $x\in I$.
+A sweep is a linear order on $P$, with no requirement to extend the
+partial order. A family of sweeps, possibly with repetitions, is a
+\emph{sweep system} if, for every interval $I$ and $y\notin I$, some
+sweep puts $y$ before all of $I$. Write $\sd(P)$ for the minimum
+family size \cite[Definition~1, p.~19]{bv}. The empty interval counts,
+so a singleton needs one sweep. We allow zero sweeps on the empty poset.
+
+Boldi and Vigna \cite[Proposition~3, pp.~25--26]{bv} bound $\sd(P)$
+below by the largest size $\theta(P)$ of a subset without a three-element
+chain and above by $2w(P)$ for $|P|\ge2$. Their construction starts
+two sweeps with each chain of a partition, one in each direction.
+A singleton chain needs just one sweep. Thus the Greene--Kleitman
+theorem \cite{gk}, in the form of \cite[Theorem~2.4, pp.~438--439]{tr},
+already gives the numerical answer by minimizing
+$\sum_C\min(2,|C|)$ over chain partitions of $P$.
+To describe the minimizing orders themselves, we use the classical
+product $Q=P\times\{0<1\}$ with componentwise order
+\cite[p.~439]{tr}.
+
+For each $y$ set $I_0(y)=P\setminus\{x:x\ge y\}$ and
+$I_1(y)=P\setminus\{x:x\le y\}$. Say that an order \emph{meets}
+$(y,i)$ if it puts $y$ before all of $I_i(y)$.
+
+\begin{theorem}\label{main}
+A set of requirements in $Q$ can be met by one order exactly when
+it is a chain. A family is a sweep system exactly when its orders
+collectively meet all of $Q$. Consequently
+\[
+                 \sd(P)=w(Q)=\theta(P).
+\]
+All minimum systems arise by partitioning $Q$ into $w(Q)$ chains
+and choosing for each chain any order meeting its requirements.
+\end{theorem}
+
+\begin{proof}
+The two sets $I_i(y)$ are convex, one downward closed and the other
+upward closed. Every interval missing $y$ is contained in at least
+one of them, since otherwise it would contain points on both sides
+of $y$ and hence $y$. This proves the family criterion.
+
+An order meets $(y,0)$ exactly when all predecessors of $y$ in the
+order are strictly above $y$ in $P$. For $(y,1)$ they must all be
+strictly below $y$. Within each tag the points thus form a chain.
+If $(a,0)$ and $(b,1)$ are met and $a\ne b$, then $a<b$ whichever
+occurs first, by applying the condition at the later point. This gives
+comparability in $Q$ even across tags, including when $a=b$.
+
+Conversely, let $A$ and $B$ be the projections of the tag-$0$ and
+tag-$1$ parts of a chain. Both are chains and $a\le b$ for all
+$a\in A$, $b\in B$. List $A$ in decreasing order, then $B\setminus A$
+in increasing order, then all remaining points arbitrarily. Any common
+point is greatest in $A$ and therefore first. Every earlier point
+of a member of $B\setminus A$ is smaller, and every earlier point
+of a member of $A$ is larger. This meets the whole chain.
+
+By Dilworth's theorem \cite[Theorem~1.1, p.~161]{di}, the least
+number of chains covering $Q$ is $w(Q)$. In any minimum system assign
+each requirement to one order meeting it. The assigned chains partition
+$Q$ and none is empty, since an unused order could be deleted. This
+also proves the assertion about all minimum systems.
+
+For completeness, an antichain in $Q$ projects injectively, and its
+tags decrease strictly along comparisons in the projection. Hence
+the projection has no three-element chain. Conversely, tag the minimal
+elements of any such subset by $1$ and the rest by $0$. Every strict
+comparison goes from a minimal to a nonminimal element, since a
+predecessor of its lower point would give a third point. These tags
+give an antichain in $Q$, proving the last equality.
+\end{proof}
+
+\begin{corollary}\label{end}
+For $|P|\ge2$, equality in $\max(2,w(P))\le\sd(P)$ holds exactly for
+chains and antichains. Equality in $\sd(P)\le 2w(P)$ holds exactly
+when $P$ has two disjoint maximum antichains.
+\end{corollary}
+\begin{proof}
+Chains give two and antichains give $|P|$. In every other case
+$w(P)\ge2$ and adjoining any outside point to a maximum antichain
+gives $w(P)+1$ points without a three-element chain. For the upper
+bound, the two tag classes in the last paragraph of the proof are
+antichains. Their sizes sum to $2w(P)$ only if both are maximum.
+Conversely the union of two disjoint maximum antichains has the
+required size and any three of its points include an incomparable pair.
+\end{proof}
+
+\begin{corollary}\label{multi}
+For integers $m_y\ge0$, require at least $m_y$ sweeps separating $y$
+from each interval missing it. Counting repetitions, the minimum is
+\[
+ \max\Bigl\{\sum_{y\in S}m_y:S\subseteq P
+                       \text{ has no three-element chain}\Bigr\}.
+\]
+\end{corollary}
+\begin{proof}
+Each tag of $y$ must be met $m_y$ times, which suffices by containment
+in $I_i(y)$. Replace each $(y,i)$ by $m_y$ incomparable copies, keeping
+all strict comparisons between different originals. Assign its copies
+to distinct sweeps meeting it. Each sweep receives a chain, and each
+chain conversely needs just one sweep by Theorem~\ref{main}.
+Dilworth gives the width of this expanded poset. An antichain uses
+copies of incomparable originals and may take every copy of each.
+Projection and tagging as above give the displayed maximum.
+\end{proof}
+
+\section{Examples and staircase regions}
+
+The other classes in the same question admit short formulas.
+For chains, antichains and complete bipartite orders this recovers
+the values in \cite[pp.~26--27]{bv}, since every poset of height at
+most two has $\theta(P)=|P|$.
+
+\begin{corollary}\label{tree}
+In a forest ordered by ancestry, with ancestors smaller, let $L$
+be the leaves and $M$ the maximal nonleaves. Then $\sd(P)=|L|+|M|$.
+In Figure~6 of \cite[p.~21]{bv} the value is six.
+\end{corollary}
+\begin{proof}
+$L$ and $M$ are disjoint antichains. For the reverse bound, split
+a three-chain-free set into its minimal elements $A$ and the remaining
+antichain $B$. Match each nonleaf of $A$ to a member of $M$ among
+its descendants, allowing the vertex itself. Distinct
+matches follow from disjoint subtrees. Likewise match each member of
+$B$ to a descendant leaf, possibly itself. None of those leaves is
+in $A$, as each lies strictly above some member of $A$ in the order.
+Thus $|A\setminus L|\le|M|$ and $|A\cap L|+|B|\le|L|$. In the figure
+$L=\{x,t,v,z\}$ and $M=\{y,w\}$.
+\end{proof}
+
+\begin{corollary}\label{grid}
+For $P=\prod_{i=1}^d\{0,\ldots,a_i\}$ with integers $a_i\ge0$, let
+$r=\sum_i a_i$ and let $c_j$ count points of coordinate sum $j$.
+Then $\sd(P)=c_{\lfloor r/2\rfloor}+c_{\lfloor r/2\rfloor+1}$.
+In particular $\sd(\{0,1\}^d)=\binom{d+1}{\lfloor(d+1)/2\rfloor}$.
+\end{corollary}
+\begin{proof}
+Partition the grid into chains of consecutive ranks whose extreme
+ranks sum to $r$. Start with the singleton empty product. Crossing
+each old chain with the next factor gives a rectangle. Take its
+bottom row from left to right and then the remaining right column
+upward. Repeat on the remaining rectangle until empty. Each step
+raises the minimum rank by one and lowers the maximum by one whenever
+a rectangle remains, preserving the required sum. All chains meet
+rank $\lfloor r/2\rfloor$ and every nonsingleton also meets the next
+rank. These two ranks contain no three-element chain and take as
+many points from each chain as possible. For the Boolean lattice use
+Pascal's identity and symmetry, with out-of-range counts zero.
+\end{proof}
+
+Fix $k$ sweeps forming a system on $n\ge1$ points. Write $\phi(x)$
+for the vector of positions of $x$ numbered from zero. For a nonempty
+interval $I$, write $v(I)$ for the coordinatewise minimum of its vectors.
+An inclusion antichain of such intervals generates the lower set of
+all grid points dominated by some $v(I)$ in
+$\{0,\ldots,n-1\}^k$ \cite[Definition~2, p.~22]{bv}.
+
+\begin{corollary}\label{regions}
+A lower set occurs exactly when for each maximal point $t$ the set
+$F_t=\{x:\phi(x)\ge t\}$ is nonempty and convex with $v(F_t)=t$.
+Two systems of the same size on $P$ give the same family of regions
+in fixed coordinates exactly when relabelling the points by a
+permutation preserving convexity in both directions takes one
+ordered system to the other.
+\end{corollary}
+\begin{proof}
+Separation gives $F_{v(I)}=I$, since every outsider falls below one
+minimum. Thus $v$ reverses and reflects inclusion. The maximal points
+are exactly the generating vectors, as in \cite[Theorem~9, p.~23]{bv}.
+Conversely the sets $F_t$ at the maxima in the criterion are an
+antichain and generate the lower set, including the empty case.
+
+From the family recover all $v(I)$ by collecting maximal points.
+The maximal vectors in this collection are precisely the singleton
+vectors $\phi(x)$. Equal families therefore determine the same point
+vectors, inducing a unique relabelling by matching vectors. It carries
+each coordinate order to its counterpart and each interval to an
+interval by the formula for $F_t$, in either direction. Conversely
+such a relabelling preserves all generators and hence all regions.
+\end{proof}
+
+\section*{Formal coverage}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/c550bc5451de5ec39414ddaa28c77b6f656455f6/D5/S3/Combinatorics/SweepDimension/Endpoints.lean}{\texttt{Endpoints.result}}
+proves the equality with $\theta(P)$ and both endpoint equivalences for
+$|P|\geq2$. The declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/c550bc5451de5ec39414ddaa28c77b6f656455f6/D5/S3/Combinatorics/SweepDimension/Upper.lean}{\texttt{Upper.sweepDimension\_eq\_theta}}
+proves the equality with $\theta(P)$ without a cardinality restriction.
+The definition
+\href{https://github.com/the-omega-institute/trureturing/blob/c550bc5451de5ec39414ddaa28c77b6f656455f6/D5/S3/Combinatorics/SweepDimension/Basic.lean}{\texttt{IsSweepSystem}}
+quantifies over all convex sets. The chain characterization,
+product-width equality and Corollaries~\ref{multi}--\ref{regions}
+have written proofs here.
+
+\begin{thebibliography}{9}
+\bibitem{bv} P. Boldi and S. Vigna,
+\emph{The lattice of antichains of intervals: Dyck paths, level sets,
+and sweep dimension}, 2026.
+\href{https://arxiv.org/abs/2610.41385v1}{arXiv:2610.41385v1}.
+\bibitem{di} R. P. Dilworth,
+\emph{A decomposition theorem for partially ordered sets},
+Ann. of Math. (2) \textbf{51} (1950), 161--166.
+\href{https://doi.org/10.2307/1969503}{doi:10.2307/1969503}.
+\bibitem{gk} C. Greene and D. J. Kleitman,
+\emph{The structure of Sperner $k$-families},
+J. Combin. Theory Ser. A \textbf{20} (1976), 41--68.
+\href{https://doi.org/10.1016/0097-3165(76)90077-7}{doi:10.1016/0097-3165(76)90077-7}.
+\bibitem{tr} W. T. Trotter,
+\href{https://trotter.math.gatech.edu/papers/98.pdf}{\emph{Partially ordered sets}},
+in \emph{Handbook of Combinatorics}, Elsevier, 1995, 433--480.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
+

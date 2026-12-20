@@ -1,0 +1,23 @@
+{
+  "id": "boldi-vigna-general-sweep-endpoints",
+  "revision": 1,
+  "problem_ids": [
+    "boldi-vigna-general-sweep-endpoints"
+  ],
+  "topic": "The width endpoints of sweep dimension for finite posets in Boldi and Vigna, arXiv:2610.41385v1, §6, p. 31, second bullet",
+  "title": "Minimum sweeps and the width endpoints in Boldi and Vigna's question",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer Boldi and Vigna's open question on the width bounds for sweep dimension (arXiv:2610.41385v1, §6, p. 31, second bullet) by identifying the requirements that one sweep can meet with the chains in the product of a finite poset and a two-element chain. On at least two points, the lower bound holds with equality precisely for chains and antichains, and the upper bound precisely when two disjoint maximum antichains exist. The same description gives all minimum sweep systems and allows a different separation multiplicity at each point.",
+  "summary": "Sweep dimension equals the largest size of a subset without a three-element chain. The Lean declaration Upper.sweepDimension_eq_theta proves this for all finite posets. Endpoints.result gives the identity and both equality cases on at least two points. Written proofs describe all minimum systems, pointwise multiplicities, forests, products of chains and the regions of a fixed system.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/c550bc5451de5ec39414ddaa28c77b6f656455f6/D5/S3/Combinatorics/SweepDimension/Endpoints.lean"
+}
